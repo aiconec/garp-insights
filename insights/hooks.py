@@ -1,9 +1,9 @@
 import frappe
 
 app_name = "insights"
-app_title = "Insights"
+app_title = "GARP Data Studio"
 app_publisher = "Frappe Technologies Pvt. Ltd."
-app_description = "Powerful Reporting Tool for Frappe Apps"
+app_description = "Reports, dashboards and data analysis in GARP."
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
 app_email = "hello@frappe.io"
@@ -21,7 +21,7 @@ add_to_apps_screen = [
     {
         "name": "insights",
         "logo": "/assets/insights/frontend/insights-logo.png",
-        "title": "Insights",
+        "title": "GARP Data Studio",
         "route": f"/{insights_path}",
         "has_permission": "insights.permissions.check_app_permission",
     }

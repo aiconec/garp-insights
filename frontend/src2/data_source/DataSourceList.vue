@@ -139,7 +139,7 @@ const listOptions = ref({
 	},
 })
 
-document.title = __('Data Sources | Insights')
+document.title = __('Data Sources | GARP Data Studio')
 </script>
 
 <template>

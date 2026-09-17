@@ -25,7 +25,7 @@
 								: 'ml-2 w-auto opacity-100'
 						"
 					>
-						<div class="text-base-medium leading-none text-ink-gray-8">Insights</div>
+						<div class="text-base-medium leading-none text-ink-gray-8">GARP Data Studio</div>
 						<div class="mt-1 text-sm leading-none text-ink-gray-6">
 							{{
 								session.user.full_name == 'Administrator'
@@ -98,7 +98,7 @@ const userDropdownOptions = computed(() => {
 		{
 			label: __('Documentation'),
 			icon: h(HelpCircle),
-			onClick: () => window.open('https://docs.frappe.io/insights', '_blank'),
+			onClick: () => window.open('https://garp.aiconec.com/docs/modules/insights', '_blank'),
 		},
 		{
 			label: __('Join Telegram Group'),

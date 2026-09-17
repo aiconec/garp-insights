@@ -26,7 +26,7 @@ function openWorkbook() {
 }
 await waitUntil(() => dashboard.isloaded)
 
-document.title = `${dashboard.doc.title} | Insights`
+document.title = `${dashboard.doc.title} | GARP Data Studio`
 
 const canOpenWorkbook = ref(dashboard.doc.has_workbook_access)
 

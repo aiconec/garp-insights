@@ -137,7 +137,7 @@ whenever(cmdV, () => {
 })
 
 watchEffect(() => {
-	document.title = 'Workbooks | Insights'
+	document.title = 'Workbooks | GARP Data Studio'
 })
 </script>
 

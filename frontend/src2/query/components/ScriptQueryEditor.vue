@@ -38,7 +38,7 @@ wheneverChanges(
 	},
 )
 
-const DOCS_URL = 'https://docs.frappe.io/insights/querying/script-query-api'
+const DOCS_URL = 'https://garp.aiconec.com/docs/modules/insights'
 
 function openDocs() {
 	window.open(DOCS_URL, '_blank', 'noopener')

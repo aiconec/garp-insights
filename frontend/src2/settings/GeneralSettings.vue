@@ -83,7 +83,7 @@ async function setupDemoData() {
 		<SettingItem
 			v-if="session.user.is_admin && !session.user.has_demo_data"
 			label="Demo Data"
-			description="Set up sample data and a pre-built workbook to explore Insights features."
+			description="Set up sample data and a pre-built workbook to explore GARP Data Studio features."
 		>
 			<Button
 				variant="subtle"
