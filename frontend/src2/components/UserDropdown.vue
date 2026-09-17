@@ -114,7 +114,9 @@ const userDropdownOptions = computed(() => {
 			onClick: () => window.open('/app', '_blank'),
 		})
 	}
-	if (window.is_fc_site) {
+	// GARP is not hosted on Frappe Cloud: never offer to log in there, even if a site's config says otherwise.
+	const offerFrappeCloudLogin = false
+	if (offerFrappeCloudLogin) {
 		options.push({
 			icon: h(FrappeCloudIcon),
 			label: __('Login to Frappe Cloud'),
