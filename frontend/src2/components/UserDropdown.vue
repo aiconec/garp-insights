@@ -152,7 +152,9 @@ waitUntil(() => session.initialized).then(() => {
 	}
 })
 
-if (window.is_fc_site) {
+// GARP is not hosted on Frappe Cloud: never offer to log in there, even if a site's config says otherwise.
+const offerFrappeCloudLogin = false
+if (offerFrappeCloudLogin) {
 	userDropdownOptions.value.splice(userDropdownOptions.value.length - 1, 0, {
 		icon: h(FrappeCloudIcon),
 		label: __('Login to Frappe Cloud'),
