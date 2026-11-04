@@ -98,7 +98,7 @@ const userDropdownOptions = computed(() => {
 		{
 			label: __('Documentation'),
 			icon: h(HelpCircle),
-			onClick: () => window.open('https://garp.aiconec.com/docs/modules/insights', '_blank'),
+			onClick: () => window.open('https://bizconnect.id/docs/modules/insights', '_blank'),
 		},
 		{
 			label: __('Join Telegram Group'),
