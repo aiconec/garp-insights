@@ -77,7 +77,7 @@ whenever(cmdV, () => {
 
 watchEffect(() => {
 	document.title = workbook.loadFailure
-		? __('Workbook | Insights')
+		? __('Workbook | GARP Data Studio')
 		: `${workbook.doc.title} | Workbook`
 })
 

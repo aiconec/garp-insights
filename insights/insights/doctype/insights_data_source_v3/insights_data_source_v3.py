@@ -159,7 +159,7 @@ class InsightsDataSourceDocument:
 
     def on_trash(self):
         if self.is_site_db:
-            frappe.throw("Cannot delete the site database. It is needed for Insights.")
+            frappe.throw("Cannot delete the site database. It is needed for GARP Data Studio.")
 
         linked_doctypes = ["Insights Table v3", "Insights Table Link v3"]
         for doctype in linked_doctypes:
