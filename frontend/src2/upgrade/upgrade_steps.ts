@@ -35,7 +35,7 @@ export type PictureName = (typeof PICTURES)[number]
 /** What a feature page needs of the reader: the server says whether they have it. */
 export type Can = { readStandardDashboards: boolean; showInDesk: boolean; share: boolean }
 
-/** One thing a reader upgrading to Insights v3.50 gains, on a page of its own. */
+/** One thing a reader upgrading to Data Studio v3.50 gains, on a page of its own. */
 export type Feature = {
 	id: string
 	label: string
@@ -48,7 +48,7 @@ export type Feature = {
 	needs?: keyof Can
 }
 
-// What a reader upgrading to Insights v3.50 gains, most visible first. Sharing has a
+// What a reader upgrading to Data Studio v3.50 gains, most visible first. Sharing has a
 // page of its own design, before and now, and leads into the upgrade steps.
 export const features = translatedTable<Feature[]>(() => [
 	{
@@ -205,7 +205,7 @@ export const groups = translatedTable<Group[]>(() => [
 		codes: ['K1', 'N4', 'N6', 'Q13'],
 		title: __('Some numbers need a setting again'),
 		lead: [
-			__('Insights v3.50 reads a few settings differently,'),
+			__('Data Studio v3.50 reads a few settings differently,'),
 			__('so these show other numbers until you set them again.'),
 		],
 		picture: 'numberCards',
@@ -1095,7 +1095,7 @@ function memberKinds(kind: string) {
 function refusedNames(item: UpgradeItem, d: Record<string, any>): Sentence {
 	return {
 		text: say(
-			__('The {0} uses {1}, which Insights v3.50 doesn’t allow, so it fails.'),
+			__('The {0} uses {1}, which Data Studio v3.50 doesn’t allow, so it fails.'),
 			titled(
 				item.code === 'J4' ? 'import job' : item.code === 'Q5' ? d.kind : 'script',
 				d.title,

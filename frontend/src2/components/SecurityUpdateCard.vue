@@ -30,12 +30,12 @@ const description = computed(() => {
 	const { current_version, available_version, security_issues } = update.value
 	return security_issues === 1
 		? __(
-				'Insights {0} has a known security issue, fixed in {1}.',
+				'Data Studio {0} has a known security issue, fixed in {1}.',
 				current_version,
 				available_version,
 		  )
 		: __(
-				'Insights {0} has {1} known security issues, fixed in {2}.',
+				'Data Studio {0} has {1} known security issues, fixed in {2}.',
 				current_version,
 				String(security_issues),
 				available_version,

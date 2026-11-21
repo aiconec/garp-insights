@@ -144,7 +144,7 @@ const listOptions = ref({
 	},
 })
 
-document.title = __('Data Sources | Insights')
+document.title = __('Data Sources | Data Studio')
 </script>
 
 <template>

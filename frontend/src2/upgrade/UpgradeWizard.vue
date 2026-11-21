@@ -15,7 +15,7 @@ import upgrade from './upgrade'
 import UpgradeStepView from './UpgradeStepView.vue'
 import { sections, type Step } from './upgrade_steps'
 
-// The upgrade to Insights v3.50, one step at a time: a welcome, each thing that is
+// The upgrade to Data Studio v3.50, one step at a time: a welcome, each thing that is
 // new, then each group of items that needs the reader. It opens by itself on
 // each visit until Finish or Skip, except in a tab it opened a link in; the
 // sidebar card resumes it where the reader left it.
@@ -58,11 +58,11 @@ function state(step: Step) {
 		size="5xl"
 		:keyboard-shortcut="false"
 	>
-		<template #title>{{ __('Insights v3.50') }}</template>
+		<template #title>{{ __('Data Studio v3.50') }}</template>
 		<template #description>{{ __('What is new, and what the upgrade left for you') }}</template>
 		<SettingsSidebar>
 			<div class="px-1.5 pb-1 pt-2 text-base font-semibold text-ink-gray-9">
-				{{ __('Insights v3.50') }}
+				{{ __('Data Studio v3.50') }}
 			</div>
 			<template v-for="section in ['welcome', 'new', 'upgrade'] as const" :key="section">
 				<SettingsNavGroup

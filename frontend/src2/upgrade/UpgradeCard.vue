@@ -42,7 +42,7 @@ const percent = computed(() => {
 		<template #prefix>
 			<CircleArrowUp class="size-4 text-ink-gray-8" stroke-width="1.5" />
 		</template>
-		<template #title>{{ __('Insights v3.50') }}</template>
+		<template #title>{{ __('Data Studio v3.50') }}</template>
 		<template #description>
 			<span class="flex flex-col gap-1.5">
 				<span>{{ description }}</span>

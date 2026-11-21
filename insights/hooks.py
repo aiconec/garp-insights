@@ -3,12 +3,13 @@ import frappe
 from insights import desk_islands
 
 app_name = "insights"
-app_title = "Insights"
-app_publisher = "Frappe Technologies Pvt. Ltd."
-app_description = "Powerful Reporting Tool for Frappe Apps"
+app_title = "GARP Data Studio"
+app_icon_title = "Data Studio"
+app_publisher = "Aiconec GARP"
+app_description = "GARP Data Studio — dashboards and reporting for GARP ERP"
 app_icon = "octicon octicon-file-directory"
 app_color = "grey"
-app_email = "hello@frappe.io"
+app_email = "engineering@aiconec.com"
 app_license = "GNU GPLv3"
 
 export_python_type_annotations = True
@@ -25,8 +26,8 @@ insights_path = (frappe.conf.insights_path or "insights").strip("/") or "insight
 add_to_apps_screen = [
     {
         "name": "insights",
-        "logo": "/assets/insights/frontend/insights-logo.png",
-        "title": "Insights",
+        "logo": "/assets/insights/images/garp-datastudio-icon.svg",
+        "title": "Data Studio",
         "route": f"/{insights_path}",
         "has_permission": "insights.permissions.check_app_permission",
     }

@@ -257,7 +257,7 @@ class InsightsAlert(Document):
         """
         frappe.sendmail(
             recipients=self.get_recipients(),
-            subject=f"Insights Alert: {self.title}",
+            subject=f"GARP Data Studio Alert: {self.title}",
             message=message,
             reply_to=self.get_author_email(),
             now=True,
@@ -455,7 +455,7 @@ def stop(name: str, cause: str):
             return
         frappe.sendmail(
             recipients=[owner],
-            subject=_("Insights Alert stopped: {0}").format(alert.title),
+            subject=_("GARP Data Studio Alert stopped: {0}").format(alert.title),
             message=_(
                 "The alert {0} has stopped and is now disabled. {1} Enable it again to run it as yourself."
             ).format(escape_html(alert.title), escape_html(cause)),
@@ -495,7 +495,7 @@ def tell_owner_it_failed(name: str):
             return
         frappe.sendmail(
             recipients=[owner],
-            subject=_("Insights Alert failed: {0}").format(alert.title),
+            subject=_("GARP Data Studio Alert failed: {0}").format(alert.title),
             message=_(
                 "The alert {0} could not run. It will try again at its next scheduled time. Ask your administrator for the error."
             ).format(escape_html(alert.title)),

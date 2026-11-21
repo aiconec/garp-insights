@@ -13,7 +13,7 @@
 					"
 				>
 					<img
-						src="../assets/insights-logo-new.svg"
+						src="../assets/garp-datastudio-icon.svg"
 						alt="logo"
 						class="h-8 w-8 flex-shrink-0 rounded-4"
 					/>
@@ -25,7 +25,7 @@
 								: 'ml-2 w-auto opacity-100'
 						"
 					>
-						<div class="text-base-medium leading-none text-ink-gray-8">Insights</div>
+						<div class="text-base-medium leading-none text-ink-gray-8">Data Studio</div>
 						<div class="mt-1 text-sm leading-none text-ink-gray-6">
 							{{
 								session.user.full_name == 'Administrator'
@@ -98,7 +98,7 @@ const userDropdownOptions = computed(() => {
 		{
 			label: __('Documentation'),
 			icon: h(HelpCircle),
-			onClick: () => window.open('https://docs.frappe.io/insights', '_blank'),
+			onClick: () => window.open('https://bizconnect.id/docs/modules/insights', '_blank'),
 		},
 		{
 			label: __('Join Telegram Group'),
@@ -114,7 +114,9 @@ const userDropdownOptions = computed(() => {
 			onClick: () => window.open('/app', '_blank'),
 		})
 	}
-	if (window.is_fc_site) {
+	// GARP is not hosted on Frappe Cloud: never offer to log in there, even if a site's config says otherwise.
+	const offerFrappeCloudLogin = false
+	if (offerFrappeCloudLogin) {
 		options.push({
 			icon: h(FrappeCloudIcon),
 			label: __('Login to Frappe Cloud'),

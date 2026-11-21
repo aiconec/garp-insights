@@ -18,7 +18,7 @@ const workbook = inject(workbookKey)!
 				<slot name="left">
 					<router-link :to="{ path: '/workbook' }">
 						<img
-							src="../assets/insights-logo-new.svg"
+							src="../assets/garp-datastudio-icon.svg"
 							alt="logo"
 							class="h-7 rounded-4"
 						/>

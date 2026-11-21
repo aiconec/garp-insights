@@ -226,18 +226,18 @@ function onKeydown(event: KeyboardEvent) {
 		<div ref="body" class="flex min-h-0 flex-1 flex-col gap-3.5 overflow-y-auto px-8 pb-5 pt-6">
 			<template v-if="props.step.id === 'welcome'">
 				<div class="flex grow flex-col items-center justify-center gap-3 text-center">
-					<img src="../assets/insights-logo-new.svg" alt="" class="size-12 rounded-7" />
+					<img src="../assets/garp-datastudio-icon.svg" alt="" class="size-12 rounded-7" />
 					<h2 class="mt-2 text-3xl font-semibold text-ink-gray-9">
-						{{ __('Welcome to Insights v3.50') }}
+						{{ __('Welcome to Data Studio v3.50') }}
 					</h2>
 					<p class="max-w-[460px] text-p-base text-ink-gray-6">
 						{{
 							hasUpgradeSteps
 								? __(
-										'This site now runs Insights v3.50. The next pages show what is new, then what the upgrade left for you.',
+										'This site now runs Data Studio v3.50. The next pages show what is new, then what the upgrade left for you.',
 								  )
 								: __(
-										'This site now runs Insights v3.50. The next pages show what is new.',
+										'This site now runs Data Studio v3.50. The next pages show what is new.',
 								  )
 						}}
 					</p>

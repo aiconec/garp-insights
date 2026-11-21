@@ -44,7 +44,7 @@ wheneverChanges(
 	},
 )
 
-const DOCS_URL = 'https://docs.frappe.io/insights/querying/script-query-api'
+const DOCS_URL = 'https://bizconnect.id/docs/modules/insights'
 
 function openDocs() {
 	window.open(DOCS_URL, '_blank', 'noopener')
