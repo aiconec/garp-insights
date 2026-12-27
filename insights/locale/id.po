@@ -621,7 +621,7 @@ msgstr "Konten"
 
 #: frontend/src2/components/UserDropdown.vue:57
 msgid "Continue"
-msgstr "Terus"
+msgstr "Lanjutkan"
 
 #: frontend/src2/query/components/FiltersSelector.vue:113
 msgid "Convert to Expression"
